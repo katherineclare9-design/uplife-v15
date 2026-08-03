@@ -1791,24 +1791,7 @@ content = `
 
 ${[].map(item=>`
 
-<label class="workout-item">
-
-<input
-
-type="checkbox"
-
-${userData.completedToday.includes(item) ? "checked":""}
-
-onchange="completeWorkout('${item}')"
-
->
-
-<span>${item}</span>
-
-</label>
-
-`).join("")}
-
+<p>Optional regular workout available</p>
 
 </div>
 
@@ -1891,27 +1874,6 @@ onchange="completeWorkout('Event Morning Routine')"
 </div>
 
 
-<label class="workout-item">
-
-<input
-
-type="checkbox"
-
-${userData.completedToday.includes(item) ? "checked":""}
-
-onchange="completeWorkout('${item}')"
-
-
-
-
-
-<span>${item}</span>
-
-</label>
-
-
-
-`).join("")}
 
 
 
