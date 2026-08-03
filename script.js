@@ -333,8 +333,7 @@ if(userData.mode === "Period"){
 }
 
 
-if(userData.mode === "Event"){
-
+if(userData.mode === "event"){
     document.body.classList.add("event-theme");
 
 }
