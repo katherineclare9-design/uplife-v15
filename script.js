@@ -1786,11 +1786,7 @@ content = `
 
 
 
-<div class="card">
-
-<h3>🌅 Morning</h3>
-
-${vacationWorkouts.morning.map(item=>`
+<!-- Regular Morning removed in Event Mode -->
 
 
 
@@ -1824,9 +1820,9 @@ onchange="completeWorkout('${item}')"
 
 <div class="card">
 
-<h3>🌙 Night</h3>
+<h3>🌙 Night (Optional)</h3>
 
-${vacationWorkouts.nighttime.map(item=>`
+${[].map(item=>`
 
 
 
@@ -1866,8 +1862,6 @@ else if(userData.mode === "Event"){
 
 
 
-const workout = dailyWorkouts[today];
-
 content = `
 
 
@@ -1899,15 +1893,6 @@ onchange="completeWorkout('Event Morning Routine')"
 </label>
 
 </div>
-
-
-
-<div class="card">
-
-<h3>🌅 Morning</h3>
-
-${workout.morning.map(item=>`
-
 
 
 <label class="workout-item">
