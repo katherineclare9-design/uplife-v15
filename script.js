@@ -333,9 +333,8 @@ if(userData.mode === "Period"){
 }
 
 
-if(userData.mode === "event"){
+if(userData.mode === "Event"){
     document.body.classList.add("event-theme");
-
 }
 
 }
@@ -1563,23 +1562,13 @@ ${entry.details}
 
 
 
-`).join("")
-
-
-
 }
-
-
 
 </div>
 
-
-
 `;
-
-
-
-}// =====================// PERSONAL DIARY PAGE// =====================
+}
+// =====================// PERSONAL DIARY PAGE// =====================
 
 if(page === "diary"){
 
@@ -1805,28 +1794,7 @@ ${[].map(item=>`
 
 
 
-<label class="workout-item">
-
-<input
-
-type="checkbox"
-
-${userData.completedToday.includes(item) ? "checked":""}
-
-onchange="completeWorkout('${item}')"
-
-
-
-
-
-<span>${item}</span>
-
-</label>
-
-
-
-`).join("")}
-
+<p>Optional regular workout available</p>
 
 
 </div>
