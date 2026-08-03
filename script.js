@@ -1560,7 +1560,7 @@ ${entry.details}
 
 </div>
 
-
+`).join("")
 
 }
 
