@@ -1961,9 +1961,11 @@ onchange="completeWorkout('${item}')"
 
 <div class="card">
 
-<h3>🌙 Night</h3>
+<h3>🌙 Night (Optional)</h3>
 
-${workout.nighttime.map(item=>`
+<p>Optional regular workout available</p>
+
+</div>
 
 
 
