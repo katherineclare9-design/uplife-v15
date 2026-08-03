@@ -1789,6 +1789,8 @@ content = `
 
 
 
+${[].map(item=>`
+
 <label class="workout-item">
 
 <input
@@ -1799,18 +1801,13 @@ ${userData.completedToday.includes(item) ? "checked":""}
 
 onchange="completeWorkout('${item}')"
 
-
-
-
+>
 
 <span>${item}</span>
 
 </label>
 
-
-
 `).join("")}
-
 
 
 </div>
